@@ -1,0 +1,26 @@
+study,id,region,utc_offset_h,max_east_offset_h,products,daily_source,timing,day_statement,note,lagged,ge3,risk
+Arctic river discharge reconstruction (RADIT),PMC12271462,"Arctic rivers (Russia, Canada, USA)",-9 to +12,12.0,ERA5-Land,GEE daily,lagged,none,,True,True,True
+"Snow depth inversion, China",PMC12944591,China,+8,8.0,ERA5-Land,not stated,same,none,,False,True,False
+"Station Ta, snow, soil temperature records",PMC11189437,Northern Hemisphere,mixed,12.0,"ERA5, ERA5-Land",not stated,same,none,,False,True,False
+"Ozone drivers, China (RF)",PMC12834100,China,+8,8.0,ERA5,not stated,same,none,,False,True,False
+100 m daily air temperature (ConvLSTM),PMC12078530,China,+8,8.0,"ERA5, ERA5-Land","hourly, aggregated by authors",same,explicit,ERA5 hourly (UTC) converted to UTC+8,False,True,False
+"Daily air temperature, Tuscany",PMC7618111,Italy,+1,1.0,"ERA5, MODIS",not stated,same,none,,False,False,False
+"Extreme sea levels, coastal China",PMC12917148,China,+8,8.0,ERA5,not stated,both,none,24-h lagged features,True,True,True
+"Heat stress and CVD admissions, Isfahan",PMC13220392,Iran,+3.5,3.5,ERA5-Land,"hourly, aggregated by authors",both,none,DLNM lags,True,True,True
+"Heat-related mortality, England and Wales",PMC13820099,United Kingdom,0,0.0,"ERA5-Land, ERA5","Open-Meteo, local time",both,explicit,adjusted to local time,True,False,False
+Streamflow from CHIRPS and CPC (LSTM),PMC12246927,United States,-5 to -8,0.0,CHIRPS,native daily,lagged,none,,True,False,False
+Streamflow with LSTM and global data,10.3389/frwa.2023.1166124,United States,-5 to -8,0.0,ERA5,hourly,lagged,none,,True,False,False
+"Streamflow and floods, Rwanda",10.3389/fclim.2023.1158186,Rwanda,+2,2.0,IMERG,native daily,both,none,,True,False,False
+Global landslide nowcasting,10.3389/feart.2021.640043,60N-60S,mixed,12.0,IMERG,30-min summed to daily,both,none,,True,True,True
+"Synoptic PM2.5 variations, China (DL)",10.5194/acp-23-375-2023,China,+8,8.0,ERA5,"daily means, not stated",both,none,3-day input window,True,True,True
+"Daily streamflow, Skawa (boosting)",10.3390/hydrology9120226,Poland,+1,1.0,ERA5-Land,"CDS, not stated",both,none,,True,False,False
+"Daily PM2.5, Great Britain",10.1101/2020.07.19.20157396,United Kingdom,0,0.0,"ERA5, ERA5-Land, MAIAC","CDS, not stated",same,none,,False,False,False
+"PM2.5, Athens (ensemble ML)",PMC13336161,Greece,+2,2.0,"ERA5, MERRA-2",not stated,same,none,,False,False,False
+"Streamflow, Paraiba do Sul (ERA5 + ML)",10.3390/w18111337,Brazil,-3,0.0,ERA5,not stated,both,none,,True,False,False
+"Daily PM2.5, Mexico City",10.1002/essoar.10510562.2,Mexico,-6,0.0,"MAIAC, reanalysis",not stated,unclear,explicit,days defined as UTC-6,False,False,False
+PM2.5 over Europe from open data,10.3390/rs14143392,Europe,0 to +2,2.0,"ERA5-Land, ERA5, MAIAC",not stated,same,partial,target window in local time only,False,False,False
+"Drinking-water demand, northern Italy",10.3390/w15081495,Italy,+1,1.0,ERA5,CDS hourly,unclear,none,,False,False,False
+"PM2.5, Guanzhong (RF-XGBoost)",10.3390/rs14205239,China,+8,8.0,MAIAC,GEE,same,none,station rainfall 20:00-20:00 without time zone,False,True,False
+"Landslide hazard, Georgia",10.3390/geohazards7040119,Georgia,+4,4.0,"ERA5, ERA5-Land",CDS hourly,lagged,none,,True,True,True
+"Daily air pollution, Italian municipalities",10.3390/rs16071206,Italy,+1,1.0,"ERA5, Sentinel-5P",GEE daily,same,none,,False,False,False
+Landslide triggering with ERA5-Land soil moisture,10.5194/nhess-25-4907-2025,Italy (Sicily),+1,1.0,ERA5-Land,hourly,both,none,event at end of day,True,False,False
