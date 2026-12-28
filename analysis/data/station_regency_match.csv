@@ -1,0 +1,15 @@
+station_id,Station,provinsi,kabupaten_kota,reg_lat,reg_lon,km,used
+96737,Serang,Banten,Kota Serang,-6.12,106.1503,1.9,True
+96739,Curug / Budiarto,Banten,Kota Tangerang,-6.1783,106.6319,6.4,True
+96745,Jakarta / Observatory,DKI Jakarta,Jakarta Pusat,-6.1865,106.8341,0.4,True
+96751,Citeko / Puncak,Jawa Barat,Kota Bogor,-6.5971,106.806,18.1,True
+96781,Bandung / Husein,Jawa Barat,Kota Bandung,-6.9175,107.6191,4.4,True
+96791,Jatiwangi,Jawa Barat,Kabupaten Majalengka,-6.8361,108.2278,10.5,True
+96797,Tegal,Jawa Tengah,Kota Tegal,-6.8694,109.1402,2.4,True
+96805,Cilacap,Jawa Tengah,Kabupaten Cilacap,-7.726,109.014,0.9,True
+96837,Semarang,Jawa Tengah,Kota Semarang,-6.9667,110.4167,0.0,True
+96925,Sangkapura Bawean Island,Jawa Timur,Kabupaten Bangkalan,-7.03,112.75,131.8,False
+96935,Surabaya / Juanda,Jawa Timur,Kabupaten Sidoarjo,-7.4478,112.7183,10.5,True
+96937,Surabaya,Jawa Timur,Kabupaten Pamekasan,-7.16,113.48,26.9,True
+96973,Kalianget Madura Island,Jawa Timur,Kabupaten Sumenep,-7.01,113.86,12.6,True
+96987,Banyuwangi,Jawa Timur,Kabupaten Banyuwangi,-8.219,114.369,1.6,True
