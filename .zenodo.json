@@ -1,0 +1,15 @@
+{
+  "title": "daycheck and code for day-boundary leakage in antecedent predictors of extreme rainfall (Java)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "Python module daycheck (checks of the day definition of daily climate products: lagged anomaly correlation against a reference, matching hourly aggregation to a daily file, overlap of UTC days with local days for any time zone), its tests and verification, and the code and data of the study of day-boundary leakage in antecedent predictors of extreme rainfall in Java.",
+  "license": "MIT",
+  "keywords": ["data leakage", "day definition", "ERA5", "reanalysis", "extreme rainfall", "quantile regression", "SHAP", "Java"],
+  "creators": [
+    {"name": "Anam, Syaiful", "affiliation": "Universitas Brawijaya", "orcid": "0000-0002-6627-0084"},
+    {"name": "Zarkasi, Ahmad", "affiliation": "Universitas Mulawarman", "orcid": "0000-0002-9358-306X"},
+    {"name": "Jamaluddin, Ahmad Hakiim", "affiliation": "Universiti Putra Malaysia", "orcid": "0000-0002-1715-6912"},
+    {"name": "Dani, Andrea Tri Rian", "affiliation": "Universitas Mulawarman", "orcid": "0000-0003-1949-3215"},
+    {"name": "Bukhori, Hilmi Aziz", "affiliation": "Universitas Brawijaya", "orcid": "0009-0000-9907-2132"}
+  ]
+}

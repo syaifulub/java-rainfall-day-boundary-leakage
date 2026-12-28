@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "daycheck and code for day-boundary leakage in antecedent predictors of extreme rainfall (Java)"
+version: "1.0.0"
+type: software
+license: MIT
+date-released: 2026-12-25
+authors:
+  - family-names: "Anam"
+    given-names: "Syaiful"
+    orcid: "https://orcid.org/0000-0002-6627-0084"
+  - family-names: "Zarkasi"
+    given-names: "Ahmad"
+    orcid: "https://orcid.org/0000-0002-9358-306X"
+  - family-names: "Jamaluddin"
+    given-names: "Ahmad Hakiim"
+    orcid: "https://orcid.org/0000-0002-1715-6912"
+  - family-names: "Dani"
+    given-names: "Andrea Tri Rian"
+    orcid: "https://orcid.org/0000-0003-1949-3215"
+  - family-names: "Bukhori"
+    given-names: "Hilmi Aziz"
+    orcid: "https://orcid.org/0009-0000-9907-2132"

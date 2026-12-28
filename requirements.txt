@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+scikit-learn
+lightgbm==4.6.0
+matplotlib
+joblib
+# other learners, used only in the notebooks
+xgboost
+catboost
+# tests of daycheck
+pytest
